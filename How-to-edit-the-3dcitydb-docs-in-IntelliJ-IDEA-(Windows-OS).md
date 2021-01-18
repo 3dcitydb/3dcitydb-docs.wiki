@@ -1,6 +1,6 @@
 1. Install Python 3+.
 2. Install sphinx via CLI like: `C:\> pip install -U sphinx`
-3. Install the sphinx sphinx-rtd-theme via CLI `pip install sphinx-rtd-theme`
+3. Install the sphinx-rtd-theme via CLI `pip install sphinx-rtd-theme`
 4. Install IntelliJ plugin `restructuredtext`
 5. Install IntelliJ plugin `File Watchers`
 6. In Intellij `File -> Settings -> Tools -> File Watchers`, add a new project with the following settings
