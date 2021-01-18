@@ -12,4 +12,4 @@
    - Tool to Run on changes -> Working directory : `$ProjectFileDir$`
 7. Open Terminal, the root should be the project folder. Run `sphinx-build -b html source build`
 8. Under the project folder, a subfolder `build` will be created. In IntelliJ, right-click on the `index.html` file and choose `Run index.html` in the context menu.
-9. The 3dcitydb-docs welcome page will be opened in your default webbrowser. You can now edit any source file (.rst) and the html files will be created immediatelly. You just need to refresh the browser page and check the changes. Enjoy!
+9. The 3dcitydb-docs' welcome page will be opened in your default webbrowser. You can now edit any source file (.rst) and the html files will be created immediatelly. You just need to refresh the browser page and check the changes. Enjoy!
